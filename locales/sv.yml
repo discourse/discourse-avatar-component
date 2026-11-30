@@ -5,3 +5,12 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    settings:
+      latest_avatar_size: "Välj storlek på avatarerna på sidan Senaste. Standardvärdet är litet (25 px). Uppdatera sidan med ctrl+F5 eller cmd+shift+R för att se ändringarna."
+      topic_avatars_size: "Välj storlek på avatarerna bredvid ämnen i ämneslistorna. Standardvärdet är 45 px. Uppdatera sidan med ctrl+F5 eller cmd+shift+R för att se ändringarna."
+      header_avatars_size: "Välj storlek på avatarerna i sidhuvudet. Standardvärdet är 32 px. Uppdatera sidan med ctrl+F5 eller cmd+shift+R för att se ändringarna."
+      header_height: "Välj höjd på sidhuvudet. Höjden ska vara header_avatars_size + 10 px. Om header_avatars_size till exempel är 90 px ska sidhuvudet vara 100 px högt. Standardvärdet är 60 px."
+      margin_top: "Välj toppmarginalen från sidhuvudet i pixlar. Standardvärdet är 0 px."
+      avatars_border_radius: "Välj rundning av avatarernas hörn på webbplatsen. Inställningen gäller alla avatarer, även i sidhuvudet och på användarkortet. 0 % ger fyrkantiga avatarer och 50 % helt runda avatarer. Standardvärdet är 50 %"
+      mobile_avatars_size: "Välj storlek på avatarerna bredvid ämnen på mobila enheter. Minsta storlek är 45 px (standardvärdet) och största är 80 px. Uppdatera sidan med ctrl+F5 eller cmd+shift+R för att se ändringarna."
